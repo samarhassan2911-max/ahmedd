@@ -1,0 +1,6 @@
+{
+  "name": "I'm Sorry, My Love - Samar's Love & Apology Album",
+  "description": "A heartfelt, romantic couple apology and memory website featuring touching statements, photo memories, interactive love coupons, and peace offerings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
